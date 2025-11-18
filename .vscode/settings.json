@@ -1,0 +1,19 @@
+{
+    // Treat iosfwd as C++ for IntelliSense
+    "files.associations": {
+        "iosfwd": "cpp"
+    },
+
+    // Set the compiler path for IntelliSense
+    "C_Cpp.default.compilerPath": "C:/Users/admin/MSYS2/ucrt64/bin/g++.exe",
+
+    // Set CMD as the default terminal instead of PowerShell
+    "terminal.integrated.defaultProfile.windows": "Command Prompt",
+
+    // Optional: set shell executable explicitly
+    "terminal.integrated.profiles.windows": {
+        "Command Prompt": {
+            "path": "C:\\Windows\\System32\\cmd.exe"
+        }
+    }
+}
